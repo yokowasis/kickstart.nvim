@@ -6,4 +6,4 @@ uv tool install ruff
 uv tool install clang-format
 uv tool install git+https://github.com/johnnymorganz/stylua
 
-npm i -g bash-language-server
+npm i -g bash-language-server tree-sitter-cli
